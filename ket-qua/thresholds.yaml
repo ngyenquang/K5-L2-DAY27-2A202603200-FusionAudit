@@ -1,0 +1,13 @@
+# Day 27 · ngưỡng của nhóm. Mỗi dòng một lý do lấy từ track_health_0N.csv.
+calib_deg: 0.5          # tiêu chí lô, không đổi
+calib_min_frames:  3           # lý do: chuỗi 20 frame, đòi 3 frame liên tiếp (0,3 s) để một frame nhiễu đơn lẻ không thành cờ
+moving_px:         5.0         # lý do: chênh xe chạy - xe đỗ lớn nhất mỗi frame ở 11/12 camera×seq là 4,5 px; seq03 cam05 trung vị 6,1 và lớn nhất 13,8 px
+moving_speed_ms:   1.0         # lý do: xe đỗ 0,36-0,75 m/s, xe chạy 6,8-13,4 m/s, không track nào nằm giữa 0,75 và 6,7
+size_cv:           0.05        # lý do: 38/41 track size_cv = 0; hai track 0,021; một track 0,111
+yaw_jump_deg:      120         # lý do: 40/41 track max_yaw_jump = 0; một track 180 độ
+v_max_car_ms:      50          # lý do: bước di chuyển bình thường tối đa 14,1 m/s; có hai bước nhảy 84 m/s
+no_support_frames: 3           # lý do: 40/41 track luôn >= 336 điểm trong box; một track 0 điểm suốt 8 frame
+min_points: 10
+match_gate_px: 120
+car_size_range: {l: [3.0, 6.0], w: [1.4, 2.3], h: [1.2, 2.2]}
+rules_on: [calib_step, moving_only, size_plausible, size_drift, implied_speed, no_support]

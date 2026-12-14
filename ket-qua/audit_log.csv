@@ -1,0 +1,6 @@
+seq,frame,track_id,cam,reviewer,reason,finding
+sequence_03,0,7,cam05,P3,"Kiem co moving_only cam05 f00-09 (chenh 9.7 px)","Dung: xe chay track 7 lech ~18.4 px tren cam05 nhung khop cam01/cam03 (1.8-2.2 px), xac nhan lech dong bo (SNS/PRC)"
+sequence_03,0,1,cam05,P3,"Doi chung xe do tren cam05 f00 de tach calibration vs dong bo","Dung: xe do track 1 khop anh cam05 (~3.9 px; trung vi xe do cam05 2.08 px), loai tru lech calibration"
+sequence_03,6,2,cam01,P3,"Kiem co yaw_flip track 2 f06-09 (nhay 180 deg)","Dung: xe do track 2 bi lat huong 180 deg trong f06-09 roi quay lai o f10 (LBL)"
+sequence_03,12,4,cam01,P3,"Kiem co implied_speed track 4 f11-12 (84.5 m/s)","Dung: track 4 bi trao ID sang xe o x=31.5 m tai f12 (ID swap voi track 6, LBL)"
+sequence_03,12,6,cam01,P3,"Kiem co implied_speed track 6 f11-12 (84.4 m/s)","Dung: track 6 bi trao ID nguoc ve xe o x=23.1 m tai f12 (ID swap voi track 4, LBL)"

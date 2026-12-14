@@ -123,9 +123,9 @@ Mỗi người chỉ commit tệp mình phụ trách; `git pull` trước khi pu
 
 ## Ghi nhận T1 · Ba nhân chứng (frame 0, sequence 01)
 
-- Xe đỗ track: ...
-- Xe chạy track: ...
-- Nhân chứng đang bất đồng (nếu có): ...
+- Xe đỗ track: 4 (0,4 m/s; 372 điểm LiDAR trong box)
+- Xe chạy track: 7 (13,1 m/s; 380 điểm LiDAR trong box)
+- Nhân chứng đang bất đồng (nếu có): không thấy theo số đo; lệch giữa cuboid chiếu và detection 2D của 2 track là 0,8–3,0 px trên cả 3 camera (< 9 px)
 
 ## Cá nhân
 
